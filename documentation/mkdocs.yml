@@ -1,6 +1,6 @@
 site_name: ORMDB Documentation
 site_description: The ORM-first relational database - typed queries, graph fetches, and safe migrations
-site_url: https://docs.skelfresearch.com/ormdb
+site_url: https://docs.incredlabs.com/ormdb
 repo_url: https://github.com/incredlabs/ormdb
 repo_name: incredlabs/ormdb
 

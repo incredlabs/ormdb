@@ -41,8 +41,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://docs.skelfresearch.com/ormdb"
-Documentation = "https://docs.skelfresearch.com/ormdb"
+Homepage = "https://docs.incredlabs.com/ormdb"
+Documentation = "https://docs.incredlabs.com/ormdb"
 Repository = "https://github.com/incredlabs/ormdb"
 
 [project.entry-points."sqlalchemy.dialects"]

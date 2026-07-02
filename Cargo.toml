@@ -8,8 +8,8 @@ edition = "2021"
 license = "MIT"
 authors = ["Dipankar Sarkar <me@dipankar.name>"]
 repository = "https://github.com/incredlabs/ormdb"
-homepage = "https://docs.skelfresearch.com/ormdb"
-documentation = "https://docs.skelfresearch.com/ormdb"
+homepage = "https://docs.incredlabs.com/ormdb"
+documentation = "https://docs.incredlabs.com/ormdb"
 
 [workspace.dependencies]
 # Core

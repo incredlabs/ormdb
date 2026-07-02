@@ -477,7 +477,7 @@ main() {
     echo "    ormdb-server --port 9000    # Start database server"
     echo "    ormdb                       # Start CLI REPL"
     echo ""
-    echo "Documentation: https://docs.skelfresearch.com/ormdb"
+    echo "Documentation: https://docs.incredlabs.com/ormdb"
     echo ""
 }
 

@@ -427,7 +427,7 @@ update_homebrew() {
     cat > "$formula_file" <<EOF
 class Ormdb < Formula
   desc "ORMDB - An embedded graph database with multi-writer support"
-  homepage "https://docs.skelfresearch.com/ormdb"
+  homepage "https://docs.incredlabs.com/ormdb"
   version "${version}"
   license "MIT"
 

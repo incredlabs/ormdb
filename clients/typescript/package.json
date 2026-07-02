@@ -63,7 +63,7 @@
   ],
   "author": "Dipankar Sarkar <me@dipankar.name>",
   "license": "MIT",
-  "homepage": "https://docs.skelfresearch.com/ormdb",
+  "homepage": "https://docs.incredlabs.com/ormdb",
   "repository": {
     "type": "git",
     "url": "https://github.com/incredlabs/ormdb"
