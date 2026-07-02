@@ -3,9 +3,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Build Status](https://github.com/incredlabs/ormdb/actions/workflows/ci.yml/badge.svg)](https://github.com/incredlabs/ormdb/actions)
 [![Rust](https://img.shields.io/badge/rust-1.75%2B-orange.svg)](https://www.rust-lang.org/)
-[![Documentation](https://img.shields.io/badge/docs-online-green.svg)](https://docs.skelfresearch.com/ormdb)
+[![Documentation](https://img.shields.io/badge/docs-online-green.svg)](https://docs.incredlabs.com/ormdb)
 
-**The database that speaks ORM natively.** No more N+1 queries. No more impedance mismatch. Just declare your model graph and let the database do the rest.
+**ORMDB — the database that speaks ORM natively.** A Rust-native, graph-aware database that fetches entire object graphs in a single round-trip. No more N+1 queries. No more impedance mismatch. Just declare your model graph and let the database do the rest.
+
+**[Website](https://ormdb.incredlabs.com) · [Documentation](https://docs.incredlabs.com/ormdb)**
 
 ---
 
@@ -93,11 +95,11 @@ engine = create_engine("ormdb://localhost:5432/mydb")
 
 | Guide | Description |
 |-------|-------------|
-| [Getting Started](https://docs.skelfresearch.com/ormdb/getting-started/) | Installation and first steps |
-| [Core Concepts](https://docs.skelfresearch.com/ormdb/concepts/) | Graph queries, MVCC, storage architecture |
-| [Tutorials](https://docs.skelfresearch.com/ormdb/tutorials/) | Schema design, querying, mutations |
-| [ORM Adapters](https://docs.skelfresearch.com/ormdb/adapters/) | Prisma, Drizzle, TypeORM, SQLAlchemy, Django |
-| [API Reference](https://docs.skelfresearch.com/ormdb/reference/) | Query API, mutations, configuration |
+| [Getting Started](https://docs.incredlabs.com/ormdb/getting-started/) | Installation and first steps |
+| [Core Concepts](https://docs.incredlabs.com/ormdb/concepts/) | Graph queries, MVCC, storage architecture |
+| [Tutorials](https://docs.incredlabs.com/ormdb/tutorials/) | Schema design, querying, mutations |
+| [ORM Adapters](https://docs.incredlabs.com/ormdb/adapters/) | Prisma, Drizzle, TypeORM, SQLAlchemy, Django |
+| [API Reference](https://docs.incredlabs.com/ormdb/reference/) | Query API, mutations, configuration |
 
 ### Architecture Docs
 
@@ -160,7 +162,7 @@ See [`docs/roadmap.md`](docs/roadmap.md) for implementation phases and milestone
 ## Community
 
 - [GitHub Issues](https://github.com/incredlabs/ormdb/issues) - Bug reports and feature requests
-- [Documentation](https://docs.skelfresearch.com/ormdb) - Full documentation site
+- [Documentation](https://docs.incredlabs.com/ormdb) - Full documentation site
 
 ## License
 
@@ -168,4 +170,10 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-Created by [Dipankar Sarkar](mailto:me@dipankar.name) at [Skelf Research](https://skelfresearch.com)
+**Part of the [incredlabs](https://www.incredlabs.com) data platform** — Rust-native infrastructure for AI.
+
+- **ORMDB** — the database that speaks ORM natively · [ormdb.incredlabs.com](https://ormdb.incredlabs.com)
+- **Liath** — the SQLite for AI agents · [liath.incredlabs.com](https://liath.incredlabs.com) · [GitHub](https://github.com/incredlabs/liath)
+- Website: [www.incredlabs.com](https://www.incredlabs.com) · Contact: [contact@incredlabs.com](mailto:contact@incredlabs.com)
+
+Created by [Dipankar Sarkar](mailto:contact@incredlabs.com) at [incredlabs](https://www.incredlabs.com).

@@ -88,4 +88,6 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 MIT License - see [LICENSE](../../LICENSE) for details.
 
-Part of the [ORMDB](https://github.com/incredlabs/ormdb) project.
+---
+
+Part of the [ORMDB](https://github.com/incredlabs/ormdb) project — the database that speaks ORM natively. [Website](https://ormdb.incredlabs.com) · [Docs](https://docs.incredlabs.com/ormdb) · Part of the [incredlabs](https://www.incredlabs.com) data platform · contact@incredlabs.com

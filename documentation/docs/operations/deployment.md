@@ -218,7 +218,7 @@ data:
 
 ```bash
 # Add ORMDB Helm repository
-helm repo add ormdb https://charts.skelfresearch.com/ormdb
+helm repo add ormdb https://charts.incredlabs.com/ormdb
 helm repo update
 
 # Install ORMDB

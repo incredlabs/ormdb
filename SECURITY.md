@@ -14,7 +14,7 @@ We take the security of ORMDB seriously. If you believe you have found a securit
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, please send an email to **security@skelfresearch.com** with:
+Instead, please send an email to **security@incredlabs.com** with:
 
 1. **Description** of the vulnerability
 2. **Steps to reproduce** the issue
@@ -82,5 +82,5 @@ Security updates are released as patch versions. We recommend:
 
 ## Contact
 
-- Security issues: security@skelfresearch.com
-- General inquiries: support@skelfresearch.com
+- Security issues: security@incredlabs.com
+- General inquiries: contact@incredlabs.com

@@ -137,7 +137,7 @@ cargo run --release
 
 ## Related Links
 
-- [ORMDB Documentation](https://docs.skelfresearch.com/ormdb)
+- [ORMDB Documentation](https://docs.incredlabs.com/ormdb)
 - [ORMDB vs SQLite (Performance)](../docs/comparisons/vs-sqlite.md)
 - [Getting Started Guide](../docs/getting-started/quickstart.md)
 - [GitHub Repository](https://github.com/incredlabs/ormdb)
