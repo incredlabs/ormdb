@@ -12,6 +12,11 @@ All notable changes to ORMDB are documented here.
 - Row-level security (RLS) support
 - Change Data Capture (CDC) streaming
 - Rust, TypeScript, and Python clients
+- Raft replication: mutations go through Raft on the leader, with linearizable
+  reads (ReadIndex), selectable read-consistency modes and deterministic commit
+  timestamps across nodes; Jepsen-style tests including leader failover
+- Snapshot graph fetch backed by a commit-timestamp oracle
+- ORMDB Studio web UI and the HTTP gateway
 
 ### Security
 

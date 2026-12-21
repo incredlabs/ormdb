@@ -113,6 +113,14 @@ ormdb/
 5. Ensure CI passes
 6. Request review from maintainers
 
+## Releasing
+
+1. Record changes under `## [Unreleased]` in [CHANGELOG.md](CHANGELOG.md) and in `documentation/docs/changelog.md`.
+2. To release, rename that section to `## [X.Y.Z] - YYYY-MM-DD` in both files and merge it.
+3. Tag and push: `git tag vX.Y.Z && git push origin vX.Y.Z`.
+
+The release workflow builds the binaries and creates the GitHub Release with that CHANGELOG.md section as its notes. If the section is missing, the release job fails and the crates.io publish after it does not run.
+
 ## Getting Help
 
 - Open an issue for questions
