@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
 authors = [
-    { name = "Dipankar Sarkar", email = "me@dipankar.name" },
+    { name = "Dipankar Sarkar", email = "25072+dipankar@users.noreply.github.com" },
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
