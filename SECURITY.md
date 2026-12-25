@@ -14,7 +14,7 @@ We take the security of ORMDB seriously. If you believe you have found a securit
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, please send an email to **contact@incredlabs.com** with:
+Instead, report it privately through GitHub: **[Report a vulnerability](https://github.com/incredlabs/ormdb/security/advisories/new)** (Security tab → "Report a vulnerability"), or send an email to **contact@incredlabs.com**. Please include:
 
 1. **Description** of the vulnerability
 2. **Steps to reproduce** the issue
